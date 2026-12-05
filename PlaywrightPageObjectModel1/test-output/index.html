@@ -25,7 +25,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,7 +39,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="navigator-link">
-              <span class="suite-name border-passed">Open Cart Test Regression PW Suite</span>
+              <span class="suite-name border-failed">Open Cart Test Regression PW Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,7 +50,7 @@
               <ul>
                 <li>
                   <a href="#" panel-name="test-xml-Open_Cart_Test_Regression_PW_Suite" class="navigator-link ">
-                    <span>C:\Users\riaz_\eclipse-workspace\Playwright2\PlaywrightPageObjectModel1\src\test\resources\TestRunner\Regression.xml</span>
+                    <span>C:\Users\riaz_\git\repository41\PlaywrightPageObjectModel1\src\test\resources\TestRunner\Regression.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,26 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">8 methods,   8 passed</span>
+                    <span class="method-stats">8 methods, 2 failed,   6 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="hide-methods failed suite-Open_Cart_Test_Regression_PW_Suite"> (hide)</a> <!-- hide-methods failed suite-Open_Cart_Test_Regression_PW_Suite -->
+                      <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="show-methods failed suite-Open_Cart_Test_Regression_PW_Suite"> (show)</a> <!-- show-methods failed suite-Open_Cart_Test_Regression_PW_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Open_Cart_Test_Regression_PW_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="com.qa.opencart.tests.HomePageTest" class="method navigator-link" hash-for-method="searchTest(iMac)">searchTest(iMac)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="com.qa.opencart.tests.HomePageTest" class="method navigator-link" hash-for-method="searchTest(Samsung)">searchTest(Samsung)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Open_Cart_Test_Regression_PW_Suite -->
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -128,17 +147,7 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="com.qa.opencart.tests.HomePageTest" class="method navigator-link" hash-for-method="searchTest(Samsung)">searchTest(Samsung)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="com.qa.opencart.tests.HomePageTest" class="method navigator-link" hash-for-method="searchTest(Macbook)">searchTest(Macbook)</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Open_Cart_Test_Regression_PW_Suite" title="com.qa.opencart.tests.HomePageTest" class="method navigator-link" hash-for-method="searchTest(iMac)">searchTest(iMac)</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content passed suite-Open_Cart_Test_Regression_PW_Suite -->
@@ -153,6 +162,196 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Open_Cart_Test_Regression_PW_Suite" class="panel Open_Cart_Test_Regression_PW_Suite">
+          <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">com.qa.opencart.tests.HomePageTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchTest(iMac)">
+                  </a> <!-- searchTest(iMac) -->
+                  <span class="method-name">searchTest</span>
+                  <span class="parameters">(iMac)</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator(&quot;input[name = &apos;search&apos;]&quot;)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:273)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3200)
+	at com.qa.opencart.pages.HomePage.doSearch(HomePage.java:31)
+	at com.qa.opencart.tests.HomePageTest.searchTest(HomePageTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator(&quot;input[name = &apos;search&apos;]&quot;)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:262)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 27 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchTest(Samsung)">
+                  </a> <!-- searchTest(Samsung) -->
+                  <span class="method-name">searchTest</span>
+                  <span class="parameters">(Samsung)</span>
+                  <div class="stack-trace">com.microsoft.playwright.PlaywrightException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator(&quot;input[name = &apos;search&apos;]&quot;)
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+	at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+	at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:273)
+	at com.microsoft.playwright.Locator.fill(Locator.java:3200)
+	at com.qa.opencart.pages.HomePage.doSearch(HomePage.java:31)
+	at com.qa.opencart.tests.HomePageTest.searchTest(HomePageTest.java:34)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:744)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+	at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message=&apos;Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+  name=&apos;Error
+  stack=&apos;Error: Error: strict mode violation: locator(&quot;input[name = &apos;search&apos;]&quot;) resolved to 2 elements:
+    1) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; placeholder=&quot;Search&quot; class=&quot;form-control input-lg&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search&quot;).setExact(true))
+    2) &lt;input type=&quot;text&quot; name=&quot;search&quot; value=&quot;Macbook&quot; id=&quot;input-search&quot; class=&quot;form-control&quot; placeholder=&quot;Keywords&quot;/&gt; aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName(&quot;Search Criteria&quot;))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator(&quot;input[name = &apos;search&apos;]&quot;)
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:262)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+	at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+	... 27 more
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Open_Cart_Test_Regression_PW_Suite-class-failed -->
           <div class="suite-Open_Cart_Test_Regression_PW_Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -175,26 +374,10 @@
               </div> <!-- method -->
               <div class="method">
                 <div class="method-content">
-                  <a name="searchTest(Samsung)">
-                  </a> <!-- searchTest(Samsung) -->
-                  <span class="method-name">searchTest</span>
-                  <span class="parameters">(Samsung)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
                   <a name="searchTest(Macbook)">
                   </a> <!-- searchTest(Macbook) -->
                   <span class="method-name">searchTest</span>
                   <span class="parameters">(Macbook)</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="searchTest(iMac)">
-                  </a> <!-- searchTest(iMac) -->
-                  <span class="method-name">searchTest</span>
-                  <span class="parameters">(iMac)</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -231,7 +414,7 @@
         </div> <!-- panel Open_Cart_Test_Regression_PW_Suite -->
         <div panel-name="test-xml-Open_Cart_Test_Regression_PW_Suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\riaz_\eclipse-workspace\Playwright2\PlaywrightPageObjectModel1\src\test\resources\TestRunner\Regression.xml</span>
+            <span class="header-content">C:\Users\riaz_\git\repository41\PlaywrightPageObjectModel1\src\test\resources\TestRunner\Regression.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
@@ -295,40 +478,40 @@ data.addRows(8);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'searchTest')
 data.setCell(0, 2, 'com.qa.opencart.tests.HomePageTest')
-data.setCell(0, 3, 4454);
+data.setCell(0, 3, 4803);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'loginPageNavigationTest')
 data.setCell(1, 2, 'com.qa.opencart.tests.LoginPageTest')
-data.setCell(1, 3, 4444);
+data.setCell(1, 3, 4612);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'appLoginTest')
 data.setCell(2, 2, 'com.qa.opencart.tests.LoginPageTest')
-data.setCell(2, 3, 885);
+data.setCell(2, 3, 613);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'searchTest')
-data.setCell(3, 2, 'com.qa.opencart.tests.HomePageTest')
-data.setCell(3, 3, 672);
+data.setCell(3, 1, 'forgotPwdLinkExistTest')
+data.setCell(3, 2, 'com.qa.opencart.tests.LoginPageTest')
+data.setCell(3, 3, 371);
 data.setCell(4, 0, 4)
 data.setCell(4, 1, 'searchTest')
 data.setCell(4, 2, 'com.qa.opencart.tests.HomePageTest')
-data.setCell(4, 3, 400);
+data.setCell(4, 3, 126);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'forgotPwdLinkExistTest')
-data.setCell(5, 2, 'com.qa.opencart.tests.LoginPageTest')
-data.setCell(5, 3, 274);
+data.setCell(5, 1, 'homePageTitleTest')
+data.setCell(5, 2, 'com.qa.opencart.tests.HomePageTest')
+data.setCell(5, 3, 47);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'homePageTitleTest')
+data.setCell(6, 1, 'searchTest')
 data.setCell(6, 2, 'com.qa.opencart.tests.HomePageTest')
-data.setCell(6, 3, 50);
+data.setCell(6, 3, 14);
 data.setCell(7, 0, 7)
 data.setCell(7, 1, 'homePageURL')
 data.setCell(7, 2, 'com.qa.opencart.tests.HomePageTest')
-data.setCell(7, 3, 6);
+data.setCell(7, 3, 5);
 window.suiteTableData['Open_Cart_Test_Regression_PW_Suite']= { tableData: data, tableDiv: 'times-div-Open_Cart_Test_Regression_PW_Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 24 seconds</span>
+              <span class="suite-total-time">Total running time: 35 seconds</span>
               <div id="times-div-Open_Cart_Test_Regression_PW_Suite">
               </div> <!-- times-div-Open_Cart_Test_Regression_PW_Suite -->
             </div> <!-- times-div -->
@@ -355,78 +538,85 @@ return data;
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
-              <div class="configuration-test before">
+              <div class="configuration-class before">
                 <span class="method-name">setup</span>
                 <span class="method-start">0 ms</span>
-              </div> <!-- configuration-test before -->
+              </div> <!-- configuration-class before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.LoginPageTest</div> <!-- chronological-class-name -->
-              <div class="configuration-test before">
+              <div class="configuration-class before">
                 <span class="method-name">setup</span>
                 <span class="method-start">0 ms</span>
-              </div> <!-- configuration-test before -->
-              <div class="test-method">
-                <span class="method-name">loginPageNavigationTest</span>
-                <span class="method-start">16913 ms</span>
-              </div> <!-- test-method -->
+              </div> <!-- configuration-class before -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">homePageTitleTest</span>
-                <span class="method-start">16928 ms</span>
+                <span class="method-start">28653 ms</span>
               </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.opencart.tests.LoginPageTest</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">loginPageNavigationTest</span>
+                <span class="method-start">28653 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">homePageURL</span>
-                <span class="method-start">17147 ms</span>
+                <span class="method-start">28819 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">searchTest(Macbook)</span>
-                <span class="method-start">17267 ms</span>
+                <span class="method-start">28898 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.LoginPageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">forgotPwdLinkExistTest</span>
-                <span class="method-start">21608 ms</span>
+                <span class="method-start">33519 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">searchTest(iMac)</span>
-                <span class="method-start">22333 ms</span>
+                <span class="method-start">34165 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.LoginPageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
                 <span class="method-name">appLoginTest</span>
-                <span class="method-start">22420 ms</span>
+                <span class="method-start">34263 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">searchTest(Samsung)</span>
-                <span class="method-start">23166 ms</span>
+                <span class="method-start">34467 ms</span>
               </div> <!-- test-method -->
+              <div class="configuration-class after">
+                <span class="method-name">teardown</span>
+                <span class="method-start">34630 ms</span>
+              </div> <!-- configuration-class after -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">com.qa.opencart.tests.LoginPageTest</div> <!-- chronological-class-name -->
-              <div class="configuration-test after">
+              <div class="configuration-class after">
                 <span class="method-name">teardown</span>
-                <span class="method-start">23419 ms</span>
-              </div> <!-- configuration-test after -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">com.qa.opencart.tests.HomePageTest</div> <!-- chronological-class-name -->
-              <div class="configuration-test after">
-                <span class="method-name">teardown</span>
-                <span class="method-start">23694 ms</span>
-              </div> <!-- configuration-test after -->
+                <span class="method-start">34991 ms</span>
+              </div> <!-- configuration-class after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
       </div> <!-- main-panel-root -->

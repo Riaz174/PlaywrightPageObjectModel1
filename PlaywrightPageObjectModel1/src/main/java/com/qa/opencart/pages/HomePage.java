@@ -6,7 +6,7 @@ public class HomePage {
 	private Page page;
 	
 	//1. String locators-OR  These are CSS Selectors
-	private String search = "input[name = 'search']";
+	private String search = "input[name='search'][placeholder='Search']";
 	private String searchIcon = "div#search button";
 	private String searchPageHeader = "div#product-search h1";
 	private String loginLink = "//*[text()='Login']"; // CSS Selector; "a:text('login')";
@@ -27,13 +27,20 @@ public class HomePage {
 		return url;
 	}
 	public String doSearch(String productName) {
-		page.fill(search, productName);
-		page.click(searchIcon);
-		String header = page.textContent(searchPageHeader);
-		System.out.println("search header is: " + header);
-		return header;
-		
-	}
+
+	    page.locator(search).fill(productName);
+
+	    page.locator(searchIcon).click();
+
+	    page.locator(searchPageHeader).waitFor();
+
+	    String header = page.locator(searchPageHeader).textContent().trim();
+
+	    System.out.println("search header is: " + header);
+
+	    return header;
+		}	
+	
 	public LoginPage navigateToLoginPage() {
 		page.click(myAccountLink);
 		page.click(loginLink);

@@ -4,15 +4,15 @@
   <listeners>
     <listener class-name="com.qa.opencart.listeners.ExtentReportListener"/>
   </listeners>
-  <test thread-count="2" parallel="tests" name="Open Cart Login Page Test(failed)" verbose="4">
+  <test thread-count="2" parallel="tests" name="Open Cart Home Page Test(failed)" verbose="4">
     <classes>
-      <class name="com.qa.opencart.tests.LoginPageTest">
+      <class name="com.qa.opencart.tests.HomePageTest">
         <methods>
-          <include name="forgotPwdLinkExistTest"/>
           <include name="setup"/>
+          <include name="searchTest" invocation-numbers="1 2"/>
           <include name="teardown"/>
         </methods>
-      </class> <!-- com.qa.opencart.tests.LoginPageTest -->
+      </class> <!-- com.qa.opencart.tests.HomePageTest -->
     </classes>
-  </test> <!-- Open Cart Login Page Test(failed) -->
+  </test> <!-- Open Cart Home Page Test(failed) -->
 </suite> <!-- Failed suite [Open Cart Test Regression PW Suite] -->

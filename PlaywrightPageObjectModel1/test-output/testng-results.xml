@@ -1,49 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="6" failed="2" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-05T00:48:47 EST" name="Open Cart Test Regression PW Suite" finished-at="2026-12-05T00:49:11 EST" duration-ms="24059">
+  <suite started-at="2026-12-05T02:49:57 EST" name="Open Cart Test Regression PW Suite" finished-at="2026-12-05T02:50:32 EST" duration-ms="35373">
     <groups>
     </groups>
-    <test started-at="2026-12-05T00:48:47 EST" name="Open Cart Login Page Test" finished-at="2026-12-05T00:49:11 EST" duration-ms="23881">
+    <test started-at="2026-12-05T02:49:57 EST" name="Open Cart Login Page Test" finished-at="2026-12-05T02:50:32 EST" duration-ms="35373">
       <class name="com.qa.opencart.tests.LoginPageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@34129c78]" started-at="2026-12-05T00:48:47 EST" name="setup" finished-at="2026-12-05T00:49:04 EST" duration-ms="16863" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@38af9828]" started-at="2026-12-05T02:49:57 EST" name="setup" finished-at="2026-12-05T02:50:26 EST" duration-ms="28630" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="loginPageNavigationTest()[pri:1, instance:com.qa.opencart.tests.LoginPageTest@34129c78]" started-at="2026-12-05T00:49:04 EST" name="loginPageNavigationTest" finished-at="2026-12-05T00:49:09 EST" duration-ms="4444" status="PASS">
+        <test-method signature="loginPageNavigationTest()[pri:1, instance:com.qa.opencart.tests.LoginPageTest@38af9828]" started-at="2026-12-05T02:50:26 EST" name="loginPageNavigationTest" finished-at="2026-12-05T02:50:30 EST" duration-ms="4612" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- loginPageNavigationTest -->
-        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:com.qa.opencart.tests.LoginPageTest@34129c78]" started-at="2026-12-05T00:49:09 EST" name="forgotPwdLinkExistTest" finished-at="2026-12-05T00:49:09 EST" duration-ms="274" status="PASS">
+        <test-method signature="forgotPwdLinkExistTest()[pri:2, instance:com.qa.opencart.tests.LoginPageTest@38af9828]" started-at="2026-12-05T02:50:31 EST" name="forgotPwdLinkExistTest" finished-at="2026-12-05T02:50:31 EST" duration-ms="371" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- forgotPwdLinkExistTest -->
-        <test-method signature="appLoginTest()[pri:3, instance:com.qa.opencart.tests.LoginPageTest@34129c78]" started-at="2026-12-05T00:49:10 EST" name="appLoginTest" finished-at="2026-12-05T00:49:11 EST" duration-ms="885" status="PASS">
+        <test-method signature="appLoginTest()[pri:3, instance:com.qa.opencart.tests.LoginPageTest@38af9828]" started-at="2026-12-05T02:50:31 EST" name="appLoginTest" finished-at="2026-12-05T02:50:32 EST" duration-ms="613" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- appLoginTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@34129c78]" started-at="2026-12-05T00:49:11 EST" name="teardown" finished-at="2026-12-05T00:49:11 EST" duration-ms="452" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.qa.opencart.tests.LoginPageTest@38af9828]" started-at="2026-12-05T02:50:32 EST" name="teardown" finished-at="2026-12-05T02:50:32 EST" duration-ms="353" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
       </class> <!-- com.qa.opencart.tests.LoginPageTest -->
     </test> <!-- Open Cart Login Page Test -->
-    <test started-at="2026-12-05T00:48:47 EST" name="Open Cart Home Page Test" finished-at="2026-12-05T00:49:11 EST" duration-ms="24059">
+    <test started-at="2026-12-05T02:49:57 EST" name="Open Cart Home Page Test" finished-at="2026-12-05T02:50:32 EST" duration-ms="35072">
       <class name="com.qa.opencart.tests.HomePageTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:48:47 EST" name="setup" finished-at="2026-12-05T00:49:04 EST" duration-ms="16924" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:49:57 EST" name="setup" finished-at="2026-12-05T02:50:26 EST" duration-ms="28630" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="homePageTitleTest()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:04 EST" name="homePageTitleTest" finished-at="2026-12-05T00:49:04 EST" duration-ms="50" status="PASS">
+        <test-method signature="homePageTitleTest()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:26 EST" name="homePageTitleTest" finished-at="2026-12-05T02:50:26 EST" duration-ms="47" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- homePageTitleTest -->
-        <test-method signature="homePageURL()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:05 EST" name="homePageURL" finished-at="2026-12-05T00:49:05 EST" duration-ms="6" status="PASS">
+        <test-method signature="homePageURL()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:26 EST" name="homePageURL" finished-at="2026-12-05T02:50:26 EST" duration-ms="5" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- homePageURL -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:05 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T00:49:09 EST" duration-ms="4454" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:26 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T02:50:31 EST" duration-ms="4803" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -54,7 +54,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:10 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T00:49:10 EST" duration-ms="672" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:31 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T02:50:31 EST" duration-ms="126" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -62,10 +62,122 @@
               </value>
             </param>
           </params>
+          <exception class="com.microsoft.playwright.PlaywrightException">
+            <message>
+              <![CDATA[Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.PlaywrightException: Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:273)
+at com.microsoft.playwright.Locator.fill(Locator.java:3200)
+at com.qa.opencart.pages.HomePage.doSearch(HomePage.java:31)
+at com.qa.opencart.tests.HomePageTest.searchTest(HomePageTest.java:34)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:262)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.PlaywrightException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:11 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T00:49:11 EST" duration-ms="400" status="PASS">
+        <test-method signature="searchTest(java.lang.String)[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:32 EST" name="searchTest" data-provider="getProductData" finished-at="2026-12-05T02:50:32 EST" duration-ms="14" status="FAIL">
           <params>
             <param index="0">
               <value>
@@ -73,10 +185,122 @@
               </value>
             </param>
           </params>
+          <exception class="com.microsoft.playwright.PlaywrightException">
+            <message>
+              <![CDATA[Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[com.microsoft.playwright.PlaywrightException: Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+
+at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:56)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:138)
+at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:131)
+at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:124)
+at com.microsoft.playwright.impl.FrameImpl.fill(FrameImpl.java:310)
+at com.microsoft.playwright.impl.LocatorImpl.fill(LocatorImpl.java:273)
+at com.microsoft.playwright.Locator.fill(Locator.java:3200)
+at com.qa.opencart.pages.HomePage.doSearch(HomePage.java:31)
+at com.qa.opencart.tests.HomePageTest.searchTest(HomePageTest.java:34)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:697)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+  name='Error
+  stack='Error: Error: strict mode violation: locator("input[name = 'search']") resolved to 2 elements:
+    1) <input type="text" name="search" value="Macbook" placeholder="Search" class="form-control input-lg"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search").setExact(true))
+    2) <input type="text" name="search" value="Macbook" id="input-search" class="form-control" placeholder="Keywords"/> aka getByRole(AriaRole.TEXTBOX, new Page.GetByRoleOptions().setName("Search Criteria"))
+
+    at CRExecutionContext.evaluateWithArguments (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\chromium\crExecutionContext.js:80:13)
+    at async LongStandingScope._race (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\utils\isomorphic\manualPromise.js:94:14)
+    at async evaluateExpression (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\javascript.js:217:12)
+    at async C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:922:22
+    at async Frame.retryWithProgressAndTimeouts (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:887:24)
+    at async Frame.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\frames.js:1003:27)
+    at async FrameDispatcher.fill (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\frameDispatcher.js:132:12)
+    at async ProgressController.run (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\progress.js:104:22)
+    at async FrameDispatcher._runCommand (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:91:14)
+    at async DispatcherConnection.dispatch (C:\Users\riaz_\AppData\Local\Temp\playwright-java-7181299020088348469\package\lib\server\dispatchers\dispatcher.js:325:22)
+}
+Call log:
+-   - waiting for locator("input[name = 'search']")
+
+at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:262)
+at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:214)
+at com.microsoft.playwright.impl.ChannelOwner.runUntil(ChannelOwner.java:136)
+... 27 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- com.microsoft.playwright.PlaywrightException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- searchTest -->
-        <test-method is-config="true" signature="teardown()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T00:49:11 EST" name="teardown" finished-at="2026-12-05T00:49:11 EST" duration-ms="356" status="PASS">
+        <test-method is-config="true" signature="teardown()[pri:0, instance:com.qa.opencart.tests.HomePageTest@1e16c0aa]" started-at="2026-12-05T02:50:32 EST" name="teardown" finished-at="2026-12-05T02:50:32 EST" duration-ms="413" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- teardown -->
