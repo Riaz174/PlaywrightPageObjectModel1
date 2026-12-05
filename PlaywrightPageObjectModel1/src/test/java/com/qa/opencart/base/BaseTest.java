@@ -24,7 +24,15 @@ public class BaseTest {
 		page = pf.initBrowser(prop);
 		homePage = new HomePage(page);
 		loginPage = new LoginPage(page);
-	}
+	
+	System.out.println("========== BASE TEST SETUP ==========");
+	System.out.println("Setup executed successfully");
+	System.out.println("prop initialized: " + (prop != null));
+	System.out.println("page initialized: " + (page != null));
+	System.out.println("homePage initialized: " + (homePage != null));
+	System.out.println("loginPage initialized: " + (loginPage != null));
+	System.out.println("=====================================");
+}
 @AfterTest
 public void teardown() {
 	page.context().browser().close();
