@@ -3,6 +3,7 @@ package com.qa.opencart.factory;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
+import java.io.InputStream;
 import java.nio.file.Paths;
 import java.util.Properties;
 
@@ -82,18 +83,26 @@ public class PlaywrightFactory {
 	 * this method is used to initialize the properties from config file
 	 */
 	public Properties init_prop() {
-		try {
-			FileInputStream ip = new FileInputStream("C:\\Users\\riaz_\\eclipse-workspace\\Playwright2\\PlaywrightPageObjectModel1\\src\\test\\resources\\config\\config.properties");
-			prop = new Properties();
-			prop.load(ip);
-		} catch (FileNotFoundException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		} catch (IOException e) {
-			// TODO Auto-generated catch block
-			e.printStackTrace();
-		}
-		return prop;
+
+	    prop = new Properties();
+
+	    try {
+	        InputStream ip = getClass().getClassLoader()
+	                .getResourceAsStream("config/config.properties");
+
+	        if (ip == null) {
+	            throw new RuntimeException(
+	                    "config.properties not found in classpath");
+	        }
+
+	        prop.load(ip);
+	        ip.close();
+
+	    } catch (IOException e) {
+	        e.printStackTrace();
+	    }
+
+	    return prop;
 	}
 	/**
 	 * take screenshot
